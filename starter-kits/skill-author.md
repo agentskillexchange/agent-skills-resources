@@ -12,6 +12,20 @@ or internal catalog.
 3. Inspect [annotated examples](../examples/annotated-skill-examples.md).
 4. Pick one real upstream tool, repo, API, or workflow.
 
+## Choose Your First Reference
+
+Use one reference that answers the question you have now, then return to the
+scaffold below. This keeps a first draft practical without treating an example
+as a catalog entry to copy.
+
+| If you need to... | Open first | Leave with |
+|---|---|---|
+| Turn a known workflow into concrete skill steps | [Annotated Skill Examples](../examples/annotated-skill-examples.md) | A workflow shape, setup evidence, and verification posture to adapt to your own source-backed task. |
+| Decide whether a draft has enough evidence for deeper evaluation | [Completed Evaluation Examples](../examples/completed-evaluations/README.md#choose-by-review-job) | A review-evidence shape and a decision boundary; do not copy the example's recommendation. |
+
+If you only need to repair a thin draft before choosing either path, start with
+the [worked quality repair](../examples/quality-checklist.md#worked-quality-repair).
+
 ## First Useful Workflow
 
 Draft a skill around one concrete job:

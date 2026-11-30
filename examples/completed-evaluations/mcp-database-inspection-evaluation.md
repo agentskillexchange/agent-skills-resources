@@ -33,6 +33,49 @@ Expected evidence: MCP config, credential scope, query log, SQL validation,
 sample result checks, data-owner decision
 ```
 
+## Completed Read-Only Scaffold
+
+Use this as a small, source-backed shape for a first database-inspection skill;
+adapt it to the reviewed server and data owner rather than copying its access
+claims. The protocol reference is the
+[official Model Context Protocol documentation](https://modelcontextprotocol.io/);
+the representative skill is
+[`postgresql-mcp-server`](https://agentskillexchange.com/skills/postgresql-mcp-server/).
+
+```markdown
+# Inspect Staging Analytics Through MCP
+
+## Use When
+
+- A data owner needs schema or bounded query findings from a staging replica.
+- The reviewed MCP server and database host are already approved.
+
+## Before You Start
+
+- Use a staging-only, read-only credential with a table allowlist and row limit.
+- Inspect the MCP configuration and allowed database host before connecting.
+- Stop and ask the data owner before any production connection, unlisted table,
+  export, or write-capable command.
+
+## Workflow
+
+1. List only the approved schemas and tables.
+2. Validate a bounded `SELECT` or `EXPLAIN` query before running it.
+3. Save the query log and a redacted sample result for owner review.
+
+## Verification
+
+- Pass: the saved config, credential scope, query log, validation output, and
+  sample result match the approved staging boundary.
+- Block: scope cannot be proved read-only, a query exceeds the row/table limit,
+  or the data owner has not reviewed the findings.
+```
+
+This is complete enough for a first review because a reviewer can trace one
+official protocol source, one inspected configuration, the no-write boundary,
+and the concrete pass or block evidence. It does not establish that any MCP
+server configuration is read-only by itself.
+
 ## Risk Review Summary
 
 - Main risk: read credentials or MCP tools expose more tables than the workflow

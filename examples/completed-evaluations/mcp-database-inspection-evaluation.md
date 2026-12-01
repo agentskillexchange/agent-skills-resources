@@ -76,6 +76,26 @@ official protocol source, one inspected configuration, the no-write boundary,
 and the concrete pass or block evidence. It does not establish that any MCP
 server configuration is read-only by itself.
 
+## Copy This Into A First Pilot
+
+If the team's own worksheet reaches `Pilot`, carry this completed example into
+the [Pilot Plan](../../templates/pilot-plan.md) as a starting packet. Replace
+the representative names and evidence below with the team's reviewed values;
+they are not approval to reuse this example's access boundary.
+
+| Pilot-plan field | Copyable starting value from this evaluation |
+|---|---|
+| `Pilot Basics` | Staging-only database inspection for one named analytics workflow, owned by the data owner. |
+| `Sandbox Scope` | Approved schemas/tables only; `SELECT` and `EXPLAIN` with row limits; no production host, export, or write-capable command. |
+| `Success Criteria` | Saved MCP config and credential scope, query log, SQL validation, redacted sample result, and data-owner review all match the approved boundary. |
+| Pilot guardrail | Stop if the read-only scope cannot be proved, a query exceeds the table or row limit, or owner review is missing. |
+| `Rollback Path` | Revoke the staging credential, disconnect the MCP server, and retain only the approved redacted review record. |
+
+Before adding a user, name the actual staging host, table allowlist, credential
+owner, and stop authority in the plan. If any of those cannot be supplied,
+return to the [Skill Evaluation Worksheet](../../templates/skill-evaluation-worksheet.md)
+as `Revisit later` rather than treating this example as a pilot approval.
+
 ## Risk Review Summary
 
 - Main risk: read credentials or MCP tools expose more tables than the workflow

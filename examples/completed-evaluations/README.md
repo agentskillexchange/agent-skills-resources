@@ -63,6 +63,23 @@ read-only boundary, verification signal, unresolved risk, and rollback
 condition. Its first-review and pilot-readiness steps turn that pattern into a
 reviewable team decision rather than a recommendation to adopt the example.
 
+## After The Pilot: Choose One Defensible Outcome
+
+When a pilot ends, do not infer the next step from a promising demo alone.
+Open the [Post-Pilot Review](../../templates/post-pilot-review.md) and route
+the measured evidence to one outcome before opening another plan:
+
+| What the evidence shows | Record this decision | Open next |
+|---|---|---|
+| A safety or failure condition cannot be fixed within the agreed boundary. | `Stop using` | Keep the blocker, cleanup owner, and future revisit condition in the [Post-Pilot Review](../../templates/post-pilot-review.md#worked-example-stop-using). |
+| One specific fix or missing proof must be retested in the same scope. | `Revisit with changes` | A fresh [Pilot Plan](../../templates/pilot-plan.md) that names the fix and the proof required. |
+| Value repeats in the current scope, but a quality, monitoring, or risk gap prevents wider access. | `Continue limited pilot` | A fresh [Pilot Plan](../../templates/pilot-plan.md) with the narrowed boundary, monitoring signal, and next criterion. |
+| Success, failure, and safety criteria are met and the evidence, ownership, monitoring, and rollback are ready. | `Expand rollout` | [Rollout Readiness](../../templates/rollout-readiness.md) to review the next stage; it is not permission to widen access immediately. |
+
+If more than one row appears to fit, choose the more conservative decision
+until the missing proof is available. The worked post-pilot examples show the
+evidence shape for each outcome without prescribing the outcome for your team.
+
 ## Carry Non-Pilot Decisions Forward
 
 When an example points to `Revisit` or `Stop`, do not leave the decision as a

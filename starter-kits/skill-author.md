@@ -12,6 +12,22 @@ or internal catalog.
 3. Inspect [annotated examples](../examples/annotated-skill-examples.md).
 4. Pick one real upstream tool, repo, API, or workflow.
 
+## Finish A First Draft In 30 Minutes
+
+Leave the first session with one small, reviewable draft—not a complete catalog
+submission. Keep the job narrow enough that a reviewer can verify its source,
+setup, boundaries, and result without guessing.
+
+| Time | Do one thing | Save this before moving on |
+|---|---|---|
+| 0–5 min | Choose one repeated job and its official upstream source. | A one-sentence `Use When` statement and source link. |
+| 5–20 min | Fill the [Copyable First Skill Scaffold](#copyable-first-skill-scaffold) for that job. | Setup, lowest-risk first step, permission/approval boundary, and one observable check. |
+| 20–30 min | Use the [First Skill Review Checklist](../checklists/first-skill-review.md). | One `Revisit with fixes` or `Move to deeper evaluation` decision, with the missing proof or next handoff named. |
+
+If you cannot name the source, the least-privilege boundary, or the pass signal,
+stop and record that gap. It is a useful first-session result; do not fill it
+with an assumed tool behavior or compatibility claim.
+
 ## Choose Your First Reference
 
 Use one reference that answers the question you have now, then return to the

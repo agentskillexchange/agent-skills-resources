@@ -12,6 +12,19 @@ full ASE catalog.
 If you already have a candidate workflow, start with the completed evaluations
 before opening a blank template:
 
+### Start With The Boundary You Need To Prove
+
+Choose a packet by the evidence question—not the product name. Open one packet,
+copy its *evidence shape*, and then return to the worksheet only after you can
+name the missing proof.
+
+| If your first question is... | Start with | The boundary it makes visible |
+|---|---|---|
+| “Can this narrow workflow be reviewed before a pilot?” | [Staff Engineer Mode](completed-evaluations/staff-engineer-mode-evaluation.md) | Requested checks, changed files, unresolved risks, and reviewer notes. |
+| “What must a person approve before a risky action proceeds?” | [HumanLayer Approval Workflow](completed-evaluations/humanlayer-approval-workflow-evaluation.md) | Approval request, approver identity, denied-action behavior, and security-review notes. |
+| “Can we trust what a read-only tool reports?” | [MCP Database Inspection](completed-evaluations/mcp-database-inspection-evaluation.md) | Credential scope, query log, SQL validation, and sample-result checks. |
+| “What proof is missing before an editorial or operational workflow can move?” | [Content Research](completed-evaluations/content-research-evaluation.md) or [OpenClaw Runtime Ops](completed-evaluations/openclaw-runtime-ops-evaluation.md) | Source, setup, workflow, command, operator, or editorial evidence. |
+
 | Visitor goal | Open first |
 |---|---|
 | Review cited research without overstating source claims | [Content Research](completed-evaluations/content-research-evaluation.md) |

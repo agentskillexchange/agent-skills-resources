@@ -77,6 +77,23 @@ Use this quick map so the author knows what to repair before returning:
 After the repair, rerun this first review and replace `Next Action` with the
 new evidence outcome.
 
+## Learn From One Completed Evidence Shape
+
+For a `Revisit with fixes` decision, open one completed packet only when it
+matches the missing proof. Copy its evidence shape, not its recommendation or
+product-specific conclusion.
+
+| Missing proof after first review | Study this completed packet | Bring back to this checklist |
+|---|---|---|
+| Source hierarchy, ownership, or saved editorial evidence | [Content Research](../examples/completed-evaluations/content-research-evaluation.md) | Reachable source, named owner, and saved review artifact. |
+| Approval boundary or denied-action behavior | [HumanLayer Approval Workflow](../examples/completed-evaluations/humanlayer-approval-workflow-evaluation.md) | Approver, escalation path, and safe behavior when approval is absent. |
+| Read-only access or trust in returned data | [MCP Database Inspection](../examples/completed-evaluations/mcp-database-inspection-evaluation.md) | Credential scope, inspected query, and a result check. |
+| Reviewable verification, changed files, or unresolved risk | [Staff Engineer Mode](../examples/completed-evaluations/staff-engineer-mode-evaluation.md) | Requested check, observable result, and remaining risk. |
+
+If the decision is `Reject` because there is no repeated workflow, no reachable
+source, or no safe boundary, record that blocker instead. Do not select a
+packet to make an unsupported workflow appear ready for review.
+
 ## Deeper Evaluation Handoff
 
 If this review moves forward, copy the evidence above into the

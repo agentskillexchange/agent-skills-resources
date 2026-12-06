@@ -16,6 +16,25 @@ resembles your workflow and copy only the evidence shape, not the decision:
 | Read-only MCP or database inspection | [MCP Database Inspection](../examples/completed-evaluations/mcp-database-inspection-evaluation.md) |
 | Day-2 operations or runtime checks | [OpenClaw Runtime Ops](../examples/completed-evaluations/openclaw-runtime-ops-evaluation.md) |
 
+## Carry First-Review Evidence In Order
+
+If the first review says `Move to deeper evaluation`, carry its evidence into
+this worksheet in this order. It keeps the evaluation tied to a specific,
+reviewable workflow instead of turning a promising skill into a broad product
+assessment.
+
+| First evidence to carry | Put it here | Do not proceed when |
+|---|---|---|
+| Reachable source, named owner, and the exact workflow to test | `Source URL`, `Framework/runtime`, and `Target workflow` | You cannot say which upstream source supports the workflow. |
+| Minimum access, write/production boundary, and approval point | `Permissions Needed` and `Risks` | Access or approval depends on an unstated assumption. |
+| Named check, pass/failure signal, and artifact or log to save | `Verification Steps` | There is no observable result to review after trying it. |
+| Remaining risk and why a bounded pilot is justified | `Mitigation` and `Decision reason` | The only evidence is that the skill sounds useful. |
+
+If any row is incomplete, return to the
+[First Skill Review Checklist](../checklists/first-skill-review.md) and record
+the missing proof before selecting `Pilot`. Do not use a completed example to
+fill an evidence gap with someone else's conclusion.
+
 ## Skill
 
 - Skill slug:

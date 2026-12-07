@@ -50,6 +50,23 @@ from the pilot instead of rewriting the whole history:
 | Risk, security, or approval notes from [`risk-review.md`](risk-review.md) and [`security-review.md`](security-review.md) | Open issues, ownership, and rollback trigger |
 | Artifact links, logs, or reviewer notes from the pilot run | Monitoring artifact/log location |
 
+## Carry Expansion Evidence In Decision Order
+
+Turn a completed pilot into a readiness decision in this order. Each answer
+should point to an observed pilot artifact, not a forecast or a claim that a
+wider rollout is “ready.”
+
+| First establish | Then complete | If the proof is missing |
+|---|---|---|
+| The measured result stayed inside the pilot's agreed success, failure, and safety criteria. | Results and decision reason | Return to [`post-pilot-review.md`](post-pilot-review.md); do not mark `Go`. |
+| The next stage preserves the tested access, team, approval, and data boundary. | Current stage and proposed next stage | Keep the workflow at the current stage or open a narrower [`pilot-plan.md`](pilot-plan.md). |
+| An accountable owner accepts every unresolved risk or manual control. | Open issues, ownership, and escalation channel | Record `Revisit` until an owner and boundary are named. |
+| A reviewer can inspect the signal, cadence, and trigger that will stop the next stage. | Monitoring and rollback | Do not widen access until the log location and rollback owner are usable. |
+
+This sequence distinguishes a measured pilot from a justified expansion: a
+positive result alone is not evidence that the wider boundary can be operated
+or rolled back safely.
+
 ## Copyable Expand-Rollout Handoff
 
 Use this only after [`post-pilot-review.md`](post-pilot-review.md) records an

@@ -1397,7 +1397,7 @@
     "name": "Guardrails AI Docs",
     "type": "Official",
     "framework": "Guardrails AI",
-    "url": "https://guardrailsai.com/guardrails/docs",
+    "url": "https://github.com/guardrails-ai/guardrails/tree/main/docs",
     "repo": "https://github.com/guardrails-ai/guardrails",
     "description": "Official Guardrails AI documentation for validation and guardrail patterns.",
     "why_it_matters": "Shows runtime validation patterns that can protect skill-backed workflows.",

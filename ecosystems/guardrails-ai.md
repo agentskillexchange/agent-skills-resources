@@ -31,5 +31,5 @@ needs structured checks before trusting or releasing model output.
 
 ## Source Links
 
-- [Guardrails AI docs](https://guardrailsai.com/guardrails/docs)
+- [Guardrails AI docs](https://github.com/guardrails-ai/guardrails/tree/main/docs)
 - [Guardrails AI GitHub](https://github.com/guardrails-ai/guardrails)

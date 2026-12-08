@@ -81,7 +81,7 @@ Generated from `data/resources.json`. Edit the JSON source, then rerun
 | [Google ADK Tools Docs](https://google.github.io/adk-docs/tools/) | Google ADK | Tool concepts help readers distinguish skill instructions from callable capabilities. |
 | [Google Agent Development Kit Docs](https://google.github.io/adk-docs/) | Google ADK | Provides official Google guidance for building agents, tools, and workflows. |
 | [Google Gemini Enterprise Agent Platform](https://cloud.google.com/products/gemini-enterprise-agent-platform) | Google Vertex AI Agent Builder | Google Cloud managed agent and enterprise search surfaces are relevant for deploying skill-adjacent workflows with cloud governance. |
-| [Guardrails AI Docs](https://guardrailsai.com/guardrails/docs) | Guardrails AI | Shows runtime validation patterns that can protect skill-backed workflows. |
+| [Guardrails AI Docs](https://github.com/guardrails-ai/guardrails/tree/main/docs) | Guardrails AI | Shows runtime validation patterns that can protect skill-backed workflows. |
 | [Guardrails AI GitHub](https://github.com/guardrails-ai/guardrails) | Guardrails AI | Provides source context for guardrail implementation and validator patterns. |
 | [Haystack Docs](https://docs.haystack.deepset.ai/docs/intro) | Haystack | Shows how production retrieval and pipeline workflows can be reviewed before skill adoption. |
 | [Haystack GitHub](https://github.com/deepset-ai/haystack) | Haystack | Provides source context for production RAG and agent pipeline patterns. |
@@ -310,7 +310,7 @@ Generated from `data/resources.json`. Edit the JSON source, then rerun
 
 | Resource | Framework | Why it matters |
 |---|---|---|
-| [Guardrails AI Docs](https://guardrailsai.com/guardrails/docs) | Guardrails AI | Shows runtime validation patterns that can protect skill-backed workflows. |
+| [Guardrails AI Docs](https://github.com/guardrails-ai/guardrails/tree/main/docs) | Guardrails AI | Shows runtime validation patterns that can protect skill-backed workflows. |
 | [Guardrails AI GitHub](https://github.com/guardrails-ai/guardrails) | Guardrails AI | Provides source context for guardrail implementation and validator patterns. |
 
 ### HELM
@@ -656,7 +656,7 @@ Generated from `data/resources.json`. Edit the JSON source, then rerun
 - **google-cloud**: [Google Gemini Enterprise Agent Platform](https://cloud.google.com/products/gemini-enterprise-agent-platform), [Vertex AI Agent Engine Overview](https://cloud.google.com/vertex-ai/generative-ai/docs/agent-engine/overview)
 - **governance**: [MLCommons AILuminate](https://mlcommons.org/ailuminate/), [NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework), [OWASP LLM Top 10 GitHub](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications)
 - **grounding**: [Ragas Docs](https://docs.ragas.io/)
-- **guardrails**: [Guardrails AI Docs](https://guardrailsai.com/guardrails/docs), [Guardrails AI GitHub](https://github.com/guardrails-ai/guardrails), [LlamaFirewall](https://github.com/meta-llama/PurpleLlama/tree/main/LlamaFirewall), [OWASP Top 10 For LLM Applications](https://genai.owasp.org/llm-top-10/)
+- **guardrails**: [Guardrails AI Docs](https://github.com/guardrails-ai/guardrails/tree/main/docs), [Guardrails AI GitHub](https://github.com/guardrails-ai/guardrails), [LlamaFirewall](https://github.com/meta-llama/PurpleLlama/tree/main/LlamaFirewall), [OWASP Top 10 For LLM Applications](https://genai.owasp.org/llm-top-10/)
 - **handoffs**: [OpenAI Agents Guide](https://platform.openai.com/docs/guides/agents)
 - **headless**: [Claude Code Headless](https://code.claude.com/docs/en/headless)
 - **hermes**: [Hermes Agent](https://github.com/NousResearch/hermes-agent), [Hermes Memory Docs](https://github.com/NousResearch/hermes-agent/blob/main/website/docs/user-guide/features/memory.md), [Hermes Skills Catalog](https://github.com/NousResearch/hermes-agent/blob/main/website/docs/reference/skills-catalog.md), [Hermes Skills Feature Docs](https://github.com/NousResearch/hermes-agent/blob/main/website/docs/user-guide/features/skills.md)
@@ -711,11 +711,11 @@ Generated from `data/resources.json`. Edit the JSON source, then rerun
 - **risk**: [NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework), [OWASP Top 10 For LLM Applications](https://genai.owasp.org/llm-top-10/)
 - **rollout**: [Vercel Deployments Docs](https://vercel.com/docs/deployments)
 - **rules**: [Cursor Rules Docs](https://docs.cursor.com/en/context/rules)
-- **runtime**: [Claude Code Settings Docs](https://docs.anthropic.com/en/docs/claude-code/settings), [Cloudflare Workers Docs](https://developers.cloudflare.com/workers/), [Fly.io Docs](https://fly.io/docs/), [Guardrails AI Docs](https://guardrailsai.com/guardrails/docs), [Lakera Docs](https://docs.lakera.ai/), [LlamaFirewall](https://github.com/meta-llama/PurpleLlama/tree/main/LlamaFirewall), [OpenClaw Docs](https://docs.openclaw.ai/), [OpenClaw Repository](https://github.com/openclaw/openclaw), [PurpleLlama GitHub](https://github.com/meta-llama/PurpleLlama), [Vercel Functions Docs](https://vercel.com/docs/functions), [Vertex AI Agent Engine Overview](https://cloud.google.com/vertex-ai/generative-ai/docs/agent-engine/overview)
+- **runtime**: [Claude Code Settings Docs](https://docs.anthropic.com/en/docs/claude-code/settings), [Cloudflare Workers Docs](https://developers.cloudflare.com/workers/), [Fly.io Docs](https://fly.io/docs/), [Guardrails AI Docs](https://github.com/guardrails-ai/guardrails/tree/main/docs), [Lakera Docs](https://docs.lakera.ai/), [LlamaFirewall](https://github.com/meta-llama/PurpleLlama/tree/main/LlamaFirewall), [OpenClaw Docs](https://docs.openclaw.ai/), [OpenClaw Repository](https://github.com/openclaw/openclaw), [PurpleLlama GitHub](https://github.com/meta-llama/PurpleLlama), [Vercel Functions Docs](https://vercel.com/docs/functions), [Vertex AI Agent Engine Overview](https://cloud.google.com/vertex-ai/generative-ai/docs/agent-engine/overview)
 - **safety**: [MLCommons AILuminate](https://mlcommons.org/ailuminate/), [NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework)
 - **scorers**: [Inspect AI Docs](https://inspect.aisi.org.uk/)
 - **sdk**: [Braintrust SDK GitHub](https://github.com/braintrustdata/braintrust-sdk-javascript), [GitHub Copilot SDK Custom Skills](https://docs.github.com/en/copilot/how-tos/copilot-sdk/features/skills), [Strands Agents Docs](https://strandsagents.com/), [Strands Agents GitHub](https://github.com/strands-agents/harness-sdk)
-- **security**: [ASE Verification](https://github.com/agentskillexchange/skills/tree/main/verification), [garak GitHub](https://github.com/NVIDIA/garak), [Guardrails AI Docs](https://guardrailsai.com/guardrails/docs), [Lakera Docs](https://docs.lakera.ai/), [LlamaFirewall](https://github.com/meta-llama/PurpleLlama/tree/main/LlamaFirewall), [OWASP LLM Top 10 GitHub](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications), [OWASP Top 10 For LLM Applications](https://genai.owasp.org/llm-top-10/), [PurpleLlama GitHub](https://github.com/meta-llama/PurpleLlama), [PyRIT Docs](https://azure.github.io/PyRIT/), [PyRIT GitHub](https://github.com/Azure/PyRIT)
+- **security**: [ASE Verification](https://github.com/agentskillexchange/skills/tree/main/verification), [garak GitHub](https://github.com/NVIDIA/garak), [Guardrails AI Docs](https://github.com/guardrails-ai/guardrails/tree/main/docs), [Lakera Docs](https://docs.lakera.ai/), [LlamaFirewall](https://github.com/meta-llama/PurpleLlama/tree/main/LlamaFirewall), [OWASP LLM Top 10 GitHub](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications), [OWASP Top 10 For LLM Applications](https://genai.owasp.org/llm-top-10/), [PurpleLlama GitHub](https://github.com/meta-llama/PurpleLlama), [PyRIT Docs](https://azure.github.io/PyRIT/), [PyRIT GitHub](https://github.com/Azure/PyRIT)
 - **serverless**: [Modal Docs](https://modal.com/docs), [Vercel Functions Docs](https://vercel.com/docs/functions)
 - **servers**: [Awesome MCP Servers](https://github.com/punkpeye/awesome-mcp-servers)
 - **settings**: [Claude Code Settings Docs](https://docs.anthropic.com/en/docs/claude-code/settings)
@@ -731,7 +731,7 @@ Generated from `data/resources.json`. Edit the JSON source, then rerun
 - **traces**: [Arize Phoenix Docs](https://arize.com/docs/phoenix), [Langfuse Docs](https://langfuse.com/docs), [Langfuse GitHub](https://github.com/langfuse/langfuse), [LangSmith Docs](https://docs.langchain.com/langsmith/observability), [Weights & Biases Weave Docs](https://docs.wandb.ai/weave)
 - **tracing**: [OpenTelemetry GenAI Semantic Conventions](https://opentelemetry.io/docs/specs/semconv/gen-ai/)
 - **triggers**: [n8n Docs](https://docs.n8n.io/)
-- **validation**: [Guardrails AI Docs](https://guardrailsai.com/guardrails/docs), [Guardrails AI GitHub](https://github.com/guardrails-ai/guardrails)
+- **validation**: [Guardrails AI Docs](https://github.com/guardrails-ai/guardrails/tree/main/docs), [Guardrails AI GitHub](https://github.com/guardrails-ai/guardrails)
 - **verification**: [ASE Verification](https://github.com/agentskillexchange/skills/tree/main/verification)
 - **workers**: [Cloudflare Workers Docs](https://developers.cloudflare.com/workers/)
 - **workflow-automation**: [n8n Docs](https://docs.n8n.io/), [n8n GitHub](https://github.com/n8n-io/n8n), [Zapier Docs](https://docs.zapier.com/)

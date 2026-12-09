@@ -8,6 +8,9 @@ This is the shareable front door for the independent
 the canonical skill catalog in [agentskillexchange/skills](https://github.com/agentskillexchange/skills)
 or on [Agent Skill Exchange](https://agentskillexchange.com/).
 
+New here? [Choose your role and leave with one useful artifact](#leave-with-one-useful-artifact)
+before browsing the wider guide.
+
 ## Start Here
 
 | Need | Link |

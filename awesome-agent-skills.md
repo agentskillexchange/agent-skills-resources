@@ -134,7 +134,7 @@ Skills sit between broad prompts and raw tools:
 | [Adding agent skills for GitHub Copilot](https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/customize-cloud-agent/add-skills) | Creating, adding, managing, and reviewing Copilot skills. |
 | [GitHub Copilot CLI skills](https://docs.github.com/en/copilot/how-tos/copilot-cli/customize-copilot/add-skills) | Skill usage in terminal-native Copilot CLI workflows. |
 | [Cursor Agent Skills](https://cursor.com/docs/context/skills) | Cursor's skill model for IDE agent workflows. |
-| [Hermes Skills Feature Docs](https://github.com/NousResearch/hermes-agent/blob/main/website/docs/user-guide/features/skills.md) | Hermes Agent skill behavior and boundaries. |
+| [Hermes Skills Feature Docs](https://github.com/NousResearch/hermes-agent/blob/main/apps/docs/content/en/user-guide/features/skills.md) | Hermes Agent skill behavior and boundaries. |
 | [OpenClaw Docs](https://docs.openclaw.ai/) | Runtime, provider, tool, and cron concepts for OpenClaw workflows. |
 | [Gemini CLI repository](https://github.com/google-gemini/gemini-cli) | Google's primary source and documentation route for Gemini CLI workflows. |
 | [OpenAI Agents SDK guide](https://developers.openai.com/api/docs/guides/agents/sdk) | Primary guide for tool-using agent apps, handoffs, guardrails, and tracing. |

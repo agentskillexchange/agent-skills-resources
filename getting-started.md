@@ -17,6 +17,23 @@ here:
 
 For the full map, use the [Docs Index](docs-index.md).
 
+## Finish One Useful First Session
+
+Do not try to read the whole hub on a first visit. Choose one route below,
+save its small result, and stop there until you have a real reason to go
+deeper.
+
+| If you chose... | Open now | Do this before you leave | Stop when you have... |
+|---|---|---|---|
+| Understand the idea | [Agent Skills 101](learning/agent-skills-101.md) | Write one repeated job you could describe as a workflow, then name why it is not just a prompt, tool, or MCP server. | One concrete workflow to explore or leave alone. |
+| Build a first skill | [Skill Author Starter Kit](starter-kits/skill-author.md#finish-a-first-draft-in-30-minutes) | Choose one real upstream source and fill only the first-draft scaffold. | A source-backed outline, or a recorded gap if you cannot name the source, boundary, or pass signal. |
+| Review skill quality | [First Skill Review Checklist](checklists/first-skill-review.md) | Review one draft against source, setup, permission, workflow, and verification evidence. | One `Reject`, `Revisit with fixes`, or `Move to deeper evaluation` decision with the missing proof named. |
+| Plan a team pilot | [Team Pilot Readiness](checklists/team-pilot-readiness.md) | Name one low- or medium-risk workflow, its owner, and its rollback boundary. | A bounded pilot question, or a reason not to start one yet. |
+
+Keep the result tied to a real source, draft, or workflow. A useful early
+answer can be “not ready”: do not substitute assumed setup details, permissions,
+or capabilities for evidence.
+
 ## Beginner Path
 
 1. Read [ecosystem-map.md](ecosystem-map.md).

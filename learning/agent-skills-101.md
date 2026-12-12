@@ -52,3 +52,22 @@ Pick one workflow your team repeats weekly. Write down:
 - What evidence proves the workflow succeeded?
 
 If those answers are clear, the workflow may be a good skill candidate.
+
+## Classify The Job Before You Draft
+
+Use the same repeated job from the exercise. Pick the smallest accurate label
+before creating a skill; a label is a useful outcome even when the job should
+not become a skill yet.
+
+| If the job is mostly... | Treat it as... | Do this next |
+|---|---|---|
+| One request with no stable trigger, steps, or proof | A prompt | Keep it as a prompt and record the outcome you want before making it reusable. |
+| One action an agent needs to call, such as a CLI, API, or browser capability | A tool | Document the input, permissions, and result; add workflow guidance only when the surrounding decisions repeat. |
+| A way to expose tools or context consistently to an agent | An MCP server | Define its data and permission boundary, then read [Skills vs Tools vs MCP](skills-vs-tools-vs-mcp.md). |
+| A repeated outcome with ordered checks, tool choices, an approval boundary, and observable evidence | A skill candidate | Open the [Skill Author Starter Kit](../starter-kits/skill-author.md) and draft only the source-backed, lowest-risk path. |
+| Still changing, unowned, or missing a safe pass signal | Ordinary documentation or a learning note | Record the gap and revisit after the team has observed the job enough to bound it. |
+
+Do not promote a job to a skill because it sounds useful. Promote it only when
+you can name the trigger, the first safe action, the boundary that needs
+approval, and the evidence that the outcome happened. Otherwise, stopping with
+a documented gap prevents a vague workflow from looking review-ready.

@@ -122,6 +122,22 @@ If one row is empty, repair the draft before review. If every row has concrete
 evidence, carry the packet into the review checklist instead of rewriting the
 same rationale from memory.
 
+## Carry Your Pattern Into Review
+
+If you chose a pattern in [Skill Design Patterns](../learning/skill-design-patterns.md#choose-a-pattern-before-you-draft), add its first review artifact to the packet. Bring only the row that matches the job; this is evidence for the review, not a second workflow to invent.
+
+| Selected pattern | First artifact a reviewer should see |
+|---|---|
+| Checklist | The ordered checks, evidence for one check, and the first stop rule. |
+| Tool setup | The least-privilege prerequisite, first read-only command, and observable connection result. |
+| Guided workflow | A short stage list that names what each stage may read or write, plus the final verification. |
+| Decision | The options considered, evidence for the choice, and the approval or hold boundary. |
+| Handoff | Current state, evidence gathered, unresolved risk, and the next safe action. |
+
+If that artifact is missing, return to the matching pattern and record the gap;
+do not substitute a plausible-looking example. With it, a reviewer can inspect
+the draft's actual job shape alongside its source, boundary, and pass signal.
+
 ## Follow The First Review Route
 
 Use the same draft and evidence packet all the way through this small loop:

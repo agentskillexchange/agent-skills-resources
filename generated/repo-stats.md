@@ -2,7 +2,7 @@
 
 Generated from current repository files.
 
-- Last generated: 2026-12-13T08:41:11Z
+- Last generated: 2026-12-14T08:35:31Z
 - Resources: 129
 - Representative mapped ASE skills: 46
 - Learning pages: 11

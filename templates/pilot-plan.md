@@ -3,6 +3,22 @@
 Use this template to define a bounded skill pilot before the team runs it on
 real work.
 
+## Start A First Pilot In Four Checks
+
+Open this plan only after the [Skill Evaluation Worksheet](skill-evaluation-worksheet.md)
+is marked `Pilot`. Before filling the longer sections below, turn its evidence
+into one bounded first run:
+
+| Check | Decide before the pilot starts | Return to the worksheet when |
+|---|---|---|
+| Scope | The one team, workflow, system or dataset, and pilot stage to try | The work expands beyond the evaluated workflow. |
+| Access | The least access and approval boundary needed for that run | The run needs an unreviewed write, production, or broader-data permission. |
+| Signal | The observable pass signal, failure signal, and artifact to save | Success can only be judged by a general impression. |
+| Stop | Who can stop it and the rollback or hold trigger | No one owns a safe stop or recovery path. |
+
+These checks make a `Pilot` decision reviewable in practice; they do not turn
+an unfinished evaluation into permission to run on real work.
+
 ## Pilot Basics
 
 - Pilot owner:

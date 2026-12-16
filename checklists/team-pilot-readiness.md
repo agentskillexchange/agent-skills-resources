@@ -49,7 +49,7 @@ that justified the pilot:
 Use the readiness result to choose the next evidence artifact:
 
 - If the pilot is not ready, record the blocker in `Next Action` and revisit this checklist after the owner, rollback path, or approval gates are clear.
-- If the pilot is ready for a sandbox or limited-team run, open [`../templates/rollout-readiness.md`](../templates/rollout-readiness.md) before expanding scope so the next stage, owner, monitoring path, and rollback trigger are explicit.
+- If the pilot is ready for a sandbox or limited-team run, open [`../templates/pilot-plan.md`](../templates/pilot-plan.md) and carry forward the scope, approval gates, success signal, and rollback path before adding users. Open rollout readiness only after measured pilot evidence supports an expansion.
 - After the pilot finishes, use [`../templates/post-pilot-review.md`](../templates/post-pilot-review.md) to decide whether to stop, revise, continue, or expand based on evidence rather than momentum.
 
 ## Next Action

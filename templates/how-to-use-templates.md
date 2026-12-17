@@ -12,8 +12,8 @@ smallest template that matches the decision in front of the team.
 3. Fill out [Risk Review](risk-review.md) and
    [Security Review](security-review.md) before touching real repos, data, or
    production systems.
-4. Use [Rollout Readiness](rollout-readiness.md) before moving from sandbox to
-   limited team or production.
+4. Use [Rollout Readiness](rollout-readiness.md) after a completed pilot when
+   measured evidence supports widening from sandbox or a limited team.
 5. Finish with [Post-Pilot Review](post-pilot-review.md) so the next team can
    learn from the pilot.
 
@@ -47,7 +47,7 @@ to combine:
 | Combined outcome | Open next | Carry forward |
 |---|---|---|
 | Risk accepts sandbox and security approves sandbox | [Pilot Plan](pilot-plan.md) | Scope limit, allowed commands, approval gate, rollback condition, and review date. |
-| Risk accepts limited team and security approves limited team | [Rollout Readiness](rollout-readiness.md) | Remaining risks, monitoring owner, log location, training need, and expansion limit. |
+| Risk accepts limited team and security approves limited team | [Pilot Plan](pilot-plan.md) | The limited-team scope, approval gate, observable signal, rollback condition, and review date. |
 | Either review blocks the pilot | The blocking review again | Required mitigation, evidence owner, approval record, and next review date. |
 
 ## Team Lead Artifact Sequence

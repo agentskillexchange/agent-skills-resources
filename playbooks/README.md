@@ -5,7 +5,21 @@ the companion repo as the canonical catalog. Use
 [agentskillexchange/skills](https://github.com/agentskillexchange/skills) for
 the full skill source of truth.
 
-## Playbooks
+## Choose A First Playbook
+
+Start with the work context you need to make safer or more repeatable. Each
+route opens one team-specific playbook with a bounded first evaluation; it is
+not a recommendation to deploy a catalog skill unchanged.
+
+| If your first workflow involves | Start here | First boundary to confirm |
+|---|---|---|
+| PR review, implementation planning, or code changes | [Engineering Teams](engineering-teams.md) | A low-risk repo, review owner, and test evidence |
+| Approvals, dependency risk, or generated-code safety | [Security Teams](security-teams.md) | A human approval owner and reproducible sandbox evidence |
+| Incidents, alerts, or production diagnosis | [SRE And Platform Teams](sre-platform-teams.md) | Read-only diagnosis and an on-call owner for actions |
+| SQL, databases, or internal-data analysis | [Data Teams](data-teams.md) | Read-only access and safe handling of query results |
+| Cited research, documentation, or publishing prep | [Content And Research Teams](content-research-teams.md) | A source audit and human editorial review |
+
+## Browse By Team
 
 | Team | Start here |
 |---|---|

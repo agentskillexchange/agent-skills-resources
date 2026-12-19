@@ -22,6 +22,24 @@ If none of these fit, pick the lowest-risk workflow that still creates a useful
 artifact. Avoid starting with production credentials, broad repo access, or
 autonomous scheduled runs.
 
+## Choose The First Signal And Stop Boundary
+
+Before opening a plan, write one observable signal and one condition that stops
+the pilot. The signal tells the team what it can learn in the first run; the
+boundary keeps a promising draft from quietly becoming a broader deployment.
+
+| Operating context | First measurable signal | Stop or rollback boundary |
+|---|---|---|
+| PR review follow-through | A reviewer can trace each proposed change to an archived comment and passing test | Stop if the agent changes files without review or cannot produce the comment-to-diff mapping |
+| Approval-gated actions | Every simulated risky action is either approved or denied by the named owner | Stop if an action can execute without an approval record or the policy cannot explain a denial |
+| Incident triage | A human can verify the timeline and recommended next step against saved logs | Stop if the workflow needs production write access, invents a command result, or lacks an on-call owner |
+| SQL or data inspection | The returned rows stay within the declared schema, query, and row limit | Stop if access exceeds read-only scope, sensitive results leave the approved boundary, or a query has no reviewer |
+| Cited research | An editor can trace each material claim to a source and flag unsupported claims | Stop if a material claim lacks a source, a source cannot be opened, or editorial review is bypassed |
+
+Use the smallest signal that would change the next decision. A useful first
+pilot can stop after finding a gap; it does not need to prove that the workflow
+should scale.
+
 ## After You Choose
 
 Move from the matrix into the smallest review artifact that matches the next

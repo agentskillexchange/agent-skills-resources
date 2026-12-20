@@ -48,7 +48,8 @@ decision:
 | If the pilot is... | Open next | Use it to decide |
 |---|---|---|
 | Still being shaped | [Team Pilot Readiness Checklist](checklists/team-pilot-readiness.md) | Whether the workflow is narrow, observable, reversible, and ready for a sandbox run |
-| Ready for expansion | [Rollout Readiness](templates/rollout-readiness.md) | Whether sandbox or limited-team evidence supports a broader rollout |
+| Approved for a bounded sandbox or limited-team trial | [Pilot Plan](templates/pilot-plan.md) | How to run the trial with a defined scope, signal, rollback, and review date |
+| A completed pilot is being considered for expansion | [Rollout Readiness](templates/rollout-readiness.md) | Whether sandbox or limited-team evidence supports a broader rollout |
 | Already completed | [Post-Pilot Review](templates/post-pilot-review.md) | Whether the workflow should continue, change, pause, or be retired |
 
 If the evidence is thin, stay in the readiness checklist and write the next

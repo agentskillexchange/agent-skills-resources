@@ -177,7 +177,7 @@ Skills sit between broad prompts and raw tools:
 
 | Need | Start here |
 |---|---|
-| Pick a first workflow | [Adoption Matrix](adoption-matrix.md) |
+| Pick a first workflow, signal, and stop boundary | [Adoption Matrix](adoption-matrix.md) |
 | Run a bounded pilot | [Playbooks](playbooks/) |
 | Record evidence | [Evaluation Templates](templates/) |
 | Review risks | [Security Review Template](templates/security-review.md) |

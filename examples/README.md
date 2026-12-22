@@ -3,9 +3,9 @@
 These pages show what good skill-shaped resources look like without copying the
 full ASE catalog.
 
-- [Annotated Skill Examples](annotated-skill-examples.md)
-- [Quality Checklist](quality-checklist.md)
-- [Completed Evaluation Examples](completed-evaluations/README.md)
+- **Draft a skill:** [Annotated Skill Examples](annotated-skill-examples.md) show the shape of a workflow.
+- **Improve a weak draft:** [Quality Checklist](quality-checklist.md) shows a worked repair before review.
+- **Evaluate a candidate:** [Completed Evaluation Examples](completed-evaluations/README.md) show evidence and decisions; choose a packet below.
 
 ## Choose A Review Packet
 

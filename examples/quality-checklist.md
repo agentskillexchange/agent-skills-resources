@@ -96,6 +96,18 @@ proof, minimum permission and approval boundary, bounded workflow, observable
 pass signal, and any open risk. A reviewer should be able to trace every claim
 in that block without guessing from the skill title.
 
+### Illustrative Evidence Block
+
+This fictional incident workflow shows the shape of the handoff. Replace every
+placeholder with evidence from the actual tool and test; it does not establish
+that any integration has been tested.
+
+- **Source and setup:** [official CLI documentation URL]; [version and install command]; [account and authenticated environment].
+- **Permission and approval:** Read one incident with [minimum read role]. Posting requires [write role] and approval of the exact draft.
+- **Workflow:** Read [incident ID], draft a summary from [fields], and stop for approval before posting.
+- **Verification:** Record [test or command output]. Pass when the posted text matches the approved draft; if access or approval is missing, stop without writing.
+- **Open risk:** [unverified permissions, missing test, or none with supporting evidence].
+
 ## Anti-Patterns
 
 - Stale popularity claims.

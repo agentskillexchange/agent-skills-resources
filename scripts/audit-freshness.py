@@ -151,7 +151,8 @@ def main() -> int:
     hard_link_failures: list[dict[str, object]] = []
     temporary_link_warnings: list[dict[str, object]] = []
     if not args.skip_http:
-        for url in sorted(url_counts):
+        for index, url in enumerate(sorted(url_counts), start=1):
+            print(f"Checking link {index}/{len(url_counts)}: {url}", file=sys.stderr, flush=True)
             result = check_url(url, args.timeout)
             link_results.append(result)
             if not result["ok"]:

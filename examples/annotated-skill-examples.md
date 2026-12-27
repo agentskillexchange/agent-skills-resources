@@ -18,7 +18,7 @@ before copying the pattern:
 
 ## Coding And Review
 
-**Slug:** `staff-engineer-mode`
+**Source:** [`staff-engineer-mode`](https://agentskillexchange.com/skills/staff-engineer-mode/)
 
 - **Why it is a good example:** It turns broad engineering judgment into a
   reusable routing skill instead of a vague persona prompt.
@@ -33,7 +33,7 @@ before copying the pattern:
 
 ## MCP Tool Connection
 
-**Slug:** `postgresql-mcp-server`
+**Source:** [`postgresql-mcp-server`](https://agentskillexchange.com/skills/postgresql-mcp-server/)
 
 - **Why it is a good example:** It connects a concrete tool surface to agent
   access through MCP.
@@ -47,7 +47,7 @@ before copying the pattern:
 
 ## SRE And Incident Ops
 
-**Slug:** `investigate-production-incidents-across-kubernetes-and-cloud-signals-with-holmesgpt`
+**Source:** [`investigate-production-incidents-across-kubernetes-and-cloud-signals-with-holmesgpt`](https://agentskillexchange.com/skills/investigate-production-incidents-across-kubernetes-and-cloud-signals-with-holmesgpt/)
 
 - **Why it is a good example:** It is framed around an on-call investigation
   loop, not just a tool name.
@@ -62,7 +62,7 @@ before copying the pattern:
 
 ## Security And Guardrails
 
-**Slug:** `route-risky-coding-agent-work-through-human-approval-checkpoints-with-humanlayer`
+**Source:** [`route-risky-coding-agent-work-through-human-approval-checkpoints-with-humanlayer`](https://agentskillexchange.com/skills/route-risky-coding-agent-work-through-human-approval-checkpoints-with-humanlayer/)
 
 - **Why it is a good example:** It encodes a safety boundary for high-risk
   coding-agent work.
@@ -76,7 +76,7 @@ before copying the pattern:
 
 ## Data Platform
 
-**Slug:** `query-and-inspect-postgres-databases-through-mcp-with-pgedge-postgres-mcp`
+**Source:** [`query-and-inspect-postgres-databases-through-mcp-with-pgedge-postgres-mcp`](https://agentskillexchange.com/skills/query-and-inspect-postgres-databases-through-mcp-with-pgedge-postgres-mcp/)
 
 - **Why it is a good example:** It scopes database work to schema discovery,
   safe querying, and inspection.
@@ -89,7 +89,7 @@ before copying the pattern:
 
 ## Content And Research
 
-**Slug:** `draft-cited-research-reports-with-storm`
+**Source:** [`draft-cited-research-reports-with-storm`](https://agentskillexchange.com/skills/draft-cited-research-reports-with-storm/)
 
 - **Why it is a good example:** It centers cited research and human review.
 - **Workflow encoded:** Research a topic, build a multi-perspective outline, and
@@ -102,7 +102,7 @@ before copying the pattern:
 
 ## OpenClaw Runtime Ops
 
-**Slug:** `run-day-2-openclaw-operations-with-production-runbooks-and-reusable-prompt-patterns-from-openclaw-runbook`
+**Source:** [`run-day-2-openclaw-operations-with-production-runbooks-and-reusable-prompt-patterns-from-openclaw-runbook`](https://agentskillexchange.com/skills/run-day-2-openclaw-operations-with-production-runbooks-and-reusable-prompt-patterns-from-openclaw-runbook/)
 
 - **Why it is a good example:** It treats runtime operations as repeatable
   runbooks, not one-off troubleshooting.
@@ -117,7 +117,7 @@ before copying the pattern:
 
 ## Hermes / Emerging Runtime
 
-**Slug:** `run-a-self-improving-personal-agent-with-hermes-agent`
+**Source:** [`run-a-self-improving-personal-agent-with-hermes-agent`](https://agentskillexchange.com/skills/run-a-self-improving-personal-agent-with-hermes-agent/)
 
 - **Why it is a good example:** It shows a persistent agent workflow with memory,
   scheduled work, and skill learning.

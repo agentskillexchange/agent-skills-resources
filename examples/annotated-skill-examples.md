@@ -80,12 +80,16 @@ before copying the pattern:
 
 - **Why it is a good example:** It scopes database work to schema discovery,
   safe querying, and inspection.
-- **Workflow encoded:** Agent-safe Postgres inspection through MCP.
+- **Workflow encoded:** Postgres inspection and query assistance through MCP.
 - **Strong metadata:** `Data Extraction & Transformation`, `MCP`,
   `security_reviewed`.
-- **Setup/usage/verification pattern:** Data skills should be explicit about
-  read/write boundaries and query validation.
-- **What authors can copy:** Start with inspection and scope before execution.
+- **Source evidence:** The listing names PostgreSQL, a Python or Docker
+  environment, and an MCP client as prerequisites; its setup calls for database
+  connection and feature configuration. It points to upstream documentation for
+  verification, but does not itself establish a read-only deployment.
+- **What authors can copy:** Name prerequisites and the verification source. For
+  a read-only workflow, separately verify database permissions and enabled tools
+  in the target environment; the `security_reviewed` label is not that proof.
 
 ## Content And Research
 

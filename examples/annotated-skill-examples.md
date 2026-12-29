@@ -100,9 +100,14 @@ before copying the pattern:
   draft a cited report.
 - **Strong metadata:** `Research & Scraping`, `Multi-Framework`,
   `security_reviewed`.
-- **Setup/usage/verification pattern:** Strong research skills separate source
-  collection, synthesis, and review.
-- **What authors can copy:** Keep citations and claim verification visible.
+- **Source evidence:** The listing names Python, `knowledge-storm`, an LLM
+  provider, and a search or retrieval backend as prerequisites. It asks the
+  operator to review generated citations before use and points to the
+  [upstream STORM project](https://github.com/stanford-oval/storm) for
+  verification.
+- **What authors can copy:** Name the dependencies and the human review step.
+  A cited draft is a starting point: check each citation and its support for the
+  associated claim before relying on or publishing it.
 
 ## OpenClaw Runtime Ops
 

@@ -73,6 +73,11 @@ before copying the pattern:
 - **Setup/usage/verification pattern:** The approval checkpoint is part of the
   workflow, not an afterthought.
 - **What authors can copy:** Put approval rules close to the risky action.
+  Name the approver and the action that requires approval, then test in a
+  non-production environment that rejection or no response does not execute
+  the action. Record the result for the target deployment; a `security_reviewed`
+  label does not replace environment-specific testing. See ASE’s
+  [verification limitations](https://agentskillexchange.com/how-we-verify-ai-agent-skills-safety-reliability/).
 
 ## Data Platform
 

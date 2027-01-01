@@ -55,10 +55,14 @@ before copying the pattern:
   into an incident investigation.
 - **Strong metadata:** `Runbooks & Diagnostics`, `Custom Agents`,
   `security_reviewed`.
-- **Setup/usage/verification pattern:** Good incident skills should separate
-  evidence collection, hypothesis, and remediation.
-- **What authors can copy:** Make the operational state explicit before
-  recommending action.
+- **Source evidence:** The listing calls for the HolmesGPT CLI or Kubernetes
+  operator, a supported LLM provider, and connected observability toolsets. It
+  describes a likely root-cause path and remediation direction, not a verified
+  diagnosis.
+- **What authors can copy:** Name the required integrations and separate
+  collected signals from hypotheses and proposed remediation. Have an operator
+  check the evidence and approve any action under the incident process before
+  applying changes.
 
 ## Security And Guardrails
 

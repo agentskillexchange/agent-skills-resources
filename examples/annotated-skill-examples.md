@@ -143,7 +143,11 @@ before copying the pattern:
   experience and coordinates work.
 - **Strong metadata:** `Templates & Workflows`, `Multi-Framework`,
   `security_reviewed`.
-- **Setup/usage/verification pattern:** Emerging-runtime skills should explain
-  persistence, memory, and boundaries.
-- **What authors can copy:** Be clear about what the agent should remember and
-  what should remain task-local.
+- **Source evidence:** The listing requires Hermes Agent and a model provider
+  or compatible endpoint, with messaging gateways optional. It points to the
+  [upstream documentation](https://hermes-agent.nousresearch.com/docs/) for
+  setup and verification and describes persistent memory and scheduled work.
+- **What authors can copy:** Name the runtime, provider and any enabled gateway.
+  Specify what may persist, who can access it, and which tasks may run on a
+  schedule; verify those choices in the target deployment before relying on
+  them. The listing alone does not establish those deployment settings.
